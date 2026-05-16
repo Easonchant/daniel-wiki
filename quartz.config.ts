@@ -8,16 +8,16 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Quartz 4",
-    pageTitleSuffix: "",
+    pageTitle: "Daniel's Wiki",
+    pageTitleSuffix: " · Daniel's Wiki",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
       provider: "plausible",
     },
-    locale: "en-US",
-    baseUrl: "quartz.jzhao.xyz",
-    ignorePatterns: ["private", "templates", ".obsidian"],
+    locale: "zh-TW",
+    baseUrl: "easonchant.github.io/daniel-wiki",
+    ignorePatterns: ["private", "templates", ".obsidian", "ABOUT_ME", "inbox", "BEFORE_SLEEP_WATCH"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
